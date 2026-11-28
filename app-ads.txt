@@ -1,4 +1,4 @@
-//
+// Cool
 OWNERDOMAIN= pixelsolutionone.github.io				
 MANAGERDOMAIN= anymanager.io				
 anymanager.io, A7676, DIRECT				
